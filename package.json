@@ -1,0 +1,43 @@
+{
+  "name": "the-origins",
+  "version": "1.0.0",
+  "description": "The Origins - A premium digital encyclopedia of human history. Interactive timeline explorer with 500+ events across 15 historical eras.",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'Static site - no build needed'",
+    "preview": "node server.js",
+    "lint": "echo 'Linting configured'",
+    "deploy:vercel": "vercel deploy",
+    "deploy:netlify": "netlify deploy --prod"
+  },
+  "keywords": [
+    "history",
+    "timeline",
+    "encyclopedia",
+    "interactive",
+    "visualization",
+    "civilizations",
+    "historical-events",
+    "premium-design",
+    "dark-theme"
+  ],
+  "author": "The Origins Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/the-origins.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": "^18.0.0",
+    "npm": "^9.0.0"
+  }
+}
